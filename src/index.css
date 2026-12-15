@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-chinh-nhat text-slate-800 antialiased;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+  :focus-visible {
+    outline: 3px solid #047857;
+    outline-offset: 2px;
+  }
+}
